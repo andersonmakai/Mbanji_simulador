@@ -1,0 +1,40 @@
+
+:root{
+  --sidebar-bg: #0b1220;
+  --gold: #c7a008;
+  --muted: #6b7280;
+}
+html,body,#root{height:100%;}
+body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f6f7f9;}
+.sidebar{
+  width:240px;
+  background:var(--sidebar-bg);
+  color:var(--gold);
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  flex-shrink:0;
+  position:sticky;
+  top:0;
+  height:100vh;
+}
+.sidebar .btn{background:transparent;border:1px solid rgba(255,255,255,0.03);color:var(--gold);text-align:left}
+.info-bubble{
+  position:absolute;
+  background:#fff;
+  color:#111;
+  border-radius:8px;
+  box-shadow:0 6px 20px rgba(2,6,23,0.12);
+  transform:translateY(8px);
+  z-index:40;
+  max-width:240px;
+}
+.info-inline{position:relative; display:inline-block}
+.min-vw-100{min-width:180px}
+.chart-card{background:#fff;border-radius:8px;border:1px solid rgba(0,0,0,0.04)}
+@media(max-width:900px){
+  .sidebar{position:fixed;left:0;top:0;bottom:0;transform:translateX(0);z-index:60;height:100vh}
+  .min-vw-100{min-width:220px}
+  .container-fluid{padding-left:16px;padding-right:16px}
+}
