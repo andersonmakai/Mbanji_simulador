@@ -172,7 +172,7 @@ export default function Simulator(){
                 <div className="small text-muted">Distribuição (principal × juros)</div>
                 <div className="d-flex gap-2 align-items-center mt-2">
                   <div style={{flex:1, height:18, background:'#eee', borderRadius:9, overflow:'hidden'}}>
-                    <!-- visual bar handled in React -->
+                    /*-- visual bar handled in React */
                   </div>
                 </div>
               </div>
